@@ -1,0 +1,11 @@
+node_modules
+dist
+server.js
+backend/.venv
+backend/data/*.rl
+backend/data/*.rl.*
+__pycache__
+*.pyc
+.pytest_cache
+.env
+*.log

@@ -1,0 +1,6 @@
+{
+  "name": "CIVICROOT",
+  "description": "AI-powered civic intelligence and root-cause discovery platform connecting municipal complaints, infrastructure assets, maintenance records, and work orders through a persistent Relate graph database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

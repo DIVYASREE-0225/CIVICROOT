@@ -1,0 +1,15 @@
+CREATE RANGE INDEX `asset_type` FOR (n:`PublicAsset`) ON (n.`infrastructure_type`);
+CREATE RANGE INDEX `complaint_category` FOR (n:`Complaint`) ON (n.`category`);
+CREATE RANGE INDEX `complaint_neighbourhood` FOR (n:`Complaint`) ON (n.`neighbourhood`);
+CREATE RANGE INDEX `complaint_status` FOR (n:`Complaint`) ON (n.`status`);
+CREATE RANGE INDEX `workorder_status` FOR (n:`WorkOrder`) ON (n.`status`);
+CREATE CONSTRAINT `asset_id` FOR (n:`PublicAsset`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `complaint_id` FOR (n:`Complaint`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `contractor_id` FOR (n:`Contractor`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `department_id` FOR (n:`Department`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `infra_id` FOR (n:`Infrastructure`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `investigation_id` FOR (n:`Investigation`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `location_id` FOR (n:`Location`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `neighbourhood_id` FOR (n:`Neighbourhood`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `repair_id` FOR (n:`RepairRecord`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `workorder_id` FOR (n:`WorkOrder`) REQUIRE (n.`id`) IS UNIQUE;

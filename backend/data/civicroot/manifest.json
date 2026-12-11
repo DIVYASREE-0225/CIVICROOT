@@ -1,0 +1,417 @@
+{
+  "format_version": 9,
+  "next_node_id": 187,
+  "next_rel_id": 369,
+  "checkpoint_lsn": 428,
+  "commit_ts": 443,
+  "node_parts": [
+    {
+      "path": "nodes/0-262144-caf3070f8eaba0bf12c1087977c0acbe.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 187,
+      "bytes": 34681
+    }
+  ],
+  "rel_parts": [
+    {
+      "path": "relationships/0-262144-ac311f5a775e7f8a59909f241dcc19e9.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 369,
+      "bytes": 7173
+    }
+  ],
+  "bytes_per_node": 185.45989141785532,
+  "bytes_per_rel": 19.439024760389522,
+  "codec": "parquet",
+  "indexes": [
+    {
+      "name": "asset_id",
+      "label": "PublicAsset",
+      "property": "id#RANGE#asset_id"
+    },
+    {
+      "name": "asset_type",
+      "label": "PublicAsset",
+      "property": "infrastructure_type"
+    },
+    {
+      "name": "complaint_category",
+      "label": "Complaint",
+      "property": "category"
+    },
+    {
+      "name": "complaint_id",
+      "label": "Complaint",
+      "property": "id#RANGE#complaint_id"
+    },
+    {
+      "name": "complaint_neighbourhood",
+      "label": "Complaint",
+      "property": "neighbourhood"
+    },
+    {
+      "name": "complaint_status",
+      "label": "Complaint",
+      "property": "status"
+    },
+    {
+      "name": "contractor_id",
+      "label": "Contractor",
+      "property": "id#RANGE#contractor_id"
+    },
+    {
+      "name": "department_id",
+      "label": "Department",
+      "property": "id#RANGE#department_id"
+    },
+    {
+      "name": "infra_id",
+      "label": "Infrastructure",
+      "property": "id#RANGE#infra_id"
+    },
+    {
+      "name": "investigation_id",
+      "label": "Investigation",
+      "property": "id#RANGE#investigation_id"
+    },
+    {
+      "name": "location_id",
+      "label": "Location",
+      "property": "id#RANGE#location_id"
+    },
+    {
+      "name": "neighbourhood_id",
+      "label": "Neighbourhood",
+      "property": "id#RANGE#neighbourhood_id"
+    },
+    {
+      "name": "repair_id",
+      "label": "RepairRecord",
+      "property": "id#RANGE#repair_id"
+    },
+    {
+      "name": "workorder_id",
+      "label": "WorkOrder",
+      "property": "id#RANGE#workorder_id"
+    },
+    {
+      "name": "workorder_status",
+      "label": "WorkOrder",
+      "property": "status"
+    }
+  ],
+  "constraints": [
+    {
+      "name": "asset_id",
+      "relationship": false,
+      "label": "PublicAsset",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "complaint_id",
+      "relationship": false,
+      "label": "Complaint",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "contractor_id",
+      "relationship": false,
+      "label": "Contractor",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "department_id",
+      "relationship": false,
+      "label": "Department",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "infra_id",
+      "relationship": false,
+      "label": "Infrastructure",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "investigation_id",
+      "relationship": false,
+      "label": "Investigation",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "location_id",
+      "relationship": false,
+      "label": "Location",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "neighbourhood_id",
+      "relationship": false,
+      "label": "Neighbourhood",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "repair_id",
+      "relationship": false,
+      "label": "RepairRecord",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "workorder_id",
+      "relationship": false,
+      "label": "WorkOrder",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    }
+  ],
+  "theater": {
+    "databases": {
+      "neo4j": [
+        25,
+        false
+      ],
+      "system": [
+        25,
+        false
+      ],
+      "system_ontologies": [
+        25,
+        false
+      ]
+    },
+    "index_details": {
+      "asset_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "PublicAsset"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "asset_type": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "PublicAsset"
+        ],
+        "properties": [
+          "infrastructure_type"
+        ],
+        "with_properties": []
+      },
+      "complaint_category": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Complaint"
+        ],
+        "properties": [
+          "category"
+        ],
+        "with_properties": []
+      },
+      "complaint_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Complaint"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "complaint_neighbourhood": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Complaint"
+        ],
+        "properties": [
+          "neighbourhood"
+        ],
+        "with_properties": []
+      },
+      "complaint_status": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Complaint"
+        ],
+        "properties": [
+          "status"
+        ],
+        "with_properties": []
+      },
+      "contractor_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Contractor"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "department_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Department"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "infra_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Infrastructure"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "investigation_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Investigation"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "location_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Location"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "neighbourhood_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Neighbourhood"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "repair_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "RepairRecord"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "workorder_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "WorkOrder"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "workorder_status": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "WorkOrder"
+        ],
+        "properties": [
+          "status"
+        ],
+        "with_properties": []
+      }
+    },
+    "index_options": {
+      "asset_id": {},
+      "asset_type": {},
+      "complaint_category": {},
+      "complaint_id": {},
+      "complaint_neighbourhood": {},
+      "complaint_status": {},
+      "contractor_id": {},
+      "department_id": {},
+      "infra_id": {},
+      "investigation_id": {},
+      "location_id": {},
+      "neighbourhood_id": {},
+      "repair_id": {},
+      "workorder_id": {},
+      "workorder_status": {}
+    },
+    "graph_types": {},
+    "current_graph_type": {
+      "node_types": [],
+      "edge_types": [],
+      "constraints": [],
+      "drop_constraint_names": []
+    },
+    "derived_constraints": {}
+  },
+  "query_engine": "in-memory",
+  "write_engine": "local"
+}
