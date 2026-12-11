@@ -9,7 +9,7 @@ CIVICROOT is an end-to-end civic intelligence and root-cause discovery platform 
 
 ## Demo Video
 
-Watch CIVICROOT in action: **[Add your 1–2 minute demo video link here]**
+Watch CIVICROOT in action: https://youtu.be/M1qSuU73vls?si=nAGs72Ankq-ixKdY
 
 ## Problem Statement
 
@@ -464,12 +464,3 @@ Run the tests and document their actual results before submitting.
 - **Future Improvements:** Real-time SCADA/IoT pressure sensor ingestion, municipal GIS shapefile import, and role-based multi-department authentication.
 
 ---
-
-## Hackathon
-
-Built for the **Neo4j Relate Hackathon**.
-
-**GitHub Topics:** `relate`, `relate-neo4j-hackathon`
-
-**Core Idea:** Transform disconnected civic complaints into connected evidence to help authorities investigate possible underlying infrastructure problems.
-
